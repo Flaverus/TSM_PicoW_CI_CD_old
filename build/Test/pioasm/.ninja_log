@@ -1,0 +1,14 @@
+# ninja log v5
+7	427	1765267096620591472	CMakeFiles/pioasm.dir/hex_output.cpp.o	80fe3954413a7eb7
+7	566	1765267096677892601	CMakeFiles/pioasm.dir/c_sdk_output.cpp.o	c419cdea7a651002
+7	579	1765267096640178497	CMakeFiles/pioasm.dir/json_output.cpp.o	805b042f821c352d
+8	582	1765267096673174593	CMakeFiles/pioasm.dir/ada_output.cpp.o	f9b40620781eb993
+8	586	1765267096641372947	CMakeFiles/pioasm.dir/go_output.cpp.o	61a1c70ca818c680
+6	604	1765267096798471440	CMakeFiles/pioasm.dir/main.cpp.o	19b9400fad3ddbd7
+7	615	1765267096808953781	CMakeFiles/pioasm.dir/pio_disassembler.cpp.o	b9a478c90de081e8
+7	792	1765267096987823784	CMakeFiles/pioasm.dir/python_output.cpp.o	753417d4bb801ba8
+7	839	1765267097033973868	CMakeFiles/pioasm.dir/gen/lexer.cpp.o	fca9b129bdc3575
+7	1671	1765267097865437251	CMakeFiles/pioasm.dir/pio_assembler.cpp.o	476e7bae1f9f3eb5
+7	1754	1765267097947435077	CMakeFiles/pioasm.dir/gen/parser.cpp.o	85c2e7f75e76f0cc
+1755	2146	1765267098337098144	pioasm	2c253a01ae12df52
+8	72	0	CMakeFiles/install.util	138e8cae4917295a

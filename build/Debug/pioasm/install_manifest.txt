@@ -1,0 +1,5 @@
+/workspace/build/Debug/pioasm-install/pioasm/pioasm
+/workspace/build/Debug/pioasm-install/pioasm/pioasmTargets.cmake
+/workspace/build/Debug/pioasm-install/pioasm/pioasmTargets-release.cmake
+/workspace/build/Debug/pioasm-install/pioasm/pioasmConfig.cmake
+/workspace/build/Debug/pioasm-install/pioasm/pioasmConfigVersion.cmake
